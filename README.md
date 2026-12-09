@@ -1,26 +1,39 @@
-# Databricks Hands-On Project
+
+# Retail Data Engineering Project
 
 ## Project Overview
-This project is designed to practice Git, GitHub, Python, and Databricks.
+This project implements an end-to-end retail data
+pipeline using Databricks and PySpark.
 
-## Technologies
-- Git
-- GitHub
-- VS Code
-- Python
+## Architecture
+
+Bronze -> Silver -> Gold
+
+### Bronze Layer
+Stores the raw customer, order, payment and product data.
+
+### Silver Layer
+Cleans and transforms the raw data.
+Removes unnecessary ingestion metadata.
+
+### Gold Layer
+Creates business-level aggregated tables for analytics.
+
+## Gold Tables
+- gold_customer_summary
+- gold_sales_summary
+- gold_product_summary
+- gold_payment_summary
+
+## Technologies Used
 - Databricks
+- PySpark
+- Unity Catalog
+- Lakeflow Declarative Pipelines
+- Git and GitHub
 
-## Learning Goals
-- Understand Git workflow
-- Learn version control
-- Practice branching and merging
-- Build an end-to-end data engineering pipeline
-git 
-
-## Git Workflow Practice
-
-1. Create files
-2. Check changes using git status
-3. Stage files using git add
-4. Commit changes using git commit
-5. Push changes using git push
+## Repository Structure
+- src/pipelines: Pipeline transformation code
+- notebooks: Development notebooks
+- data: Source data (local development only)
+- tests: Test scripts
